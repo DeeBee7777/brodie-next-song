@@ -1,0 +1,25 @@
+{
+  "name": "next-song-remote",
+  "main": "skip.mjs",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": false
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PLAYER",
+        "class_name": "Player"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Player"
+      ]
+    }
+  ]
+}
